@@ -21,7 +21,7 @@ public class EmbeddingStoreConfig {
     @Bean
     public EmbeddingStore<TextSegment> embeddingStore() {
         return PineconeEmbeddingStore.builder()
-                .apiKey("pcsk_eJcsU_ArwSZLismaZBeUKeQxdf8VGv4EFAyxNCwx1VSYe7Srtub4b1wEcnJiHS1qJgyoq")
+                .apiKey("")
                 .index("xiaozhi-index")
                 .nameSpace("xiaozhi-namespace")
                 .createIndex(PineconeServerlessIndexConfig.builder()
